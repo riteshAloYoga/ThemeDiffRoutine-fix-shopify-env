@@ -1,0 +1,32 @@
+{
+  "name": "js-file-analyzer",
+  "version": "1.0.0",
+  "description": "Fetch and group JavaScript files by domain from a webpage",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "eslint --ext .js .",
+    "lint:fix": "eslint --ext .js --fix .",
+    "format": "prettier --write \"**/*.{js,json,md,css}\""
+  },
+  "keywords": [
+    "javascript",
+    "analyzer",
+    "domain"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^17.2.3",
+    "puppeteer": "^23.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "prettier": "^3.7.4"
+  }
+}

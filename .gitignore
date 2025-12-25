@@ -1,0 +1,19 @@
+# Node
+node_modules/
+package-lock.json
+.env
+
+# Output
+out/
+
+# IDEs
+.vscode/
+.vs/
+
+# OS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
