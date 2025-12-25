@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Output
+out/
+
+# IDEs
+.vscode/
+.vs/
+
+# OS
+.DS_Store
+
+# Logs
+logs/
+*.log
+
